@@ -1,0 +1,158 @@
+:root {
+  --bg: #f7f4ef;
+  --ink: #1d1d1b;
+  --accent: #6b3d2e;
+  --panel: #ffffff;
+  --border: #ded5c9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.site-header {
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+  padding: 24px 16px 8px;
+}
+
+.site-header h1 {
+  margin: 0 0 6px;
+  font-size: 1.8rem;
+}
+
+.meta {
+  margin: 0 0 12px;
+  color: #444;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  padding-bottom: 12px;
+}
+
+.site-nav a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.site-nav a:hover {
+  color: #3d241b;
+  border-bottom: 1px solid var(--accent);
+}
+
+main {
+  max-width: 860px;
+  margin: 24px auto 48px;
+  padding: 0 16px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(29, 29, 27, 0.12);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: var(--accent);
+}
+
+.required-info {
+  font-size: 0.85rem;
+  color: #6b6b6b;
+  opacity: 0.78;
+  border-left: 3px solid var(--border);
+  padding-left: 12px;
+  margin-bottom: 16px;
+}
+
+.media {
+  background: var(--panel);
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 18px 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.media:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(29, 29, 27, 0.12);
+}
+
+.media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+.media img:hover {
+  transform: scale(1.01);
+}
+
+.media figcaption {
+  font-size: 0.95rem;
+  color: #3a3a3a;
+}
+
+.audio {
+  display: block;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.pdf-wrap {
+  margin-top: 12px;
+}
+
+.pdf {
+  width: 100%;
+  min-height: 520px;
+  border: 1px solid var(--border);
+}
+
+.pdf-note {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+@media (max-width: 600px) {
+  .site-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .site-nav {
+    gap: 8px 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
